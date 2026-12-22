@@ -1,5 +1,8 @@
-# LeetcodeDSA
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+# LeetcodeDSA — Java Problem-Solving Archive
+
+Structured archive of **64 LeetCode problem solutions** written in **Java** (`421` commits synced via [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)), covering Arrays, Two Pointers, Linked Lists, Stacks, Binary Search, and Math.
+
+> *Note: The default branch is `main` (legacy `tree/master/` links below redirect automatically).*
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
